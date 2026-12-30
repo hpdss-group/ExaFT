@@ -12,6 +12,8 @@ ExaFT 与 [CCL-D](https://github.com/hpdss-group/CCL-D) 配套——CCL-D 在通
 故障检测与恢复。ExaFT 面向 DCU/RCCL 系统开发（仓库同时包含 CUDA/NCCL
 实现），可与 Slurm 或 OpenMPI 作业中的 Megatron-LM 训练集成。
 
+海光 DCU 适配版本 [ExaFT-das](https://github.com/HYGON-AI/ExaFT-das) 已开源至海光光合社区（HYGON-AI）。
+
 ExaFT 是面向 DCU/RCCL 分布式训练的容错集合通信框架，其恢复流程提供三种恢复路径：
 
 - **框架 Checkpoint** 使用 Megatron 自身的 checkpoint 机制重启作业，并从最近一次完整

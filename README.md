@@ -16,6 +16,8 @@ fault detection and recovery for distributed training. ExaFT is developed for
 DCU/RCCL systems (a CUDA/NCCL implementation is included in this repository
 as well) and integrates with Megatron-LM jobs running under Slurm or OpenMPI.
 
+The Hygon DCU port, [ExaFT-das](https://github.com/HYGON-AI/ExaFT-das), is open-sourced in the HYGON-AI community of the HYGON Industry Ecological Cooperation Organization (HIECO).
+
 ExaFT is a fault-tolerant collective communication framework for distributed
 training on DCU/RCCL systems. Its recovery workflow provides three paths:
 
